@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pesanan Saya</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="order-page">
+
+<div class="nav">
+  <b>coffee</b>
+  <div>
+    <a href="index.html">home</a>
+    <a href="hubungi.html">Hubungi kami</a>
+    <a href="lokasi.html">Lokasi coffee</a>
+    <a href="pesanan.html" class="active">pesanan saya</a>
+  </div>
+</div>
+
+<h1 class="order-title">Pesanan Saya</h1>
+
+<div class="order-cover">
+<div id="orderList"></div>
+
+<!-- TOMBOL BUKA STRUK -->
+<button class="btn active" onclick="bukaStruk()" style="margin-left:50px;margin-top:10px">
+    Lihat Struk
+</button>
+
+<!-- STRUK (POPUP) -->
+    <div id="strukOverlay" class="struk-overlay">
+    <div class="struk-box" id="strukBox">
+        <h2 class="struk-title">COFFEE</h2>
+        <hr>
+
+        <div id="strukTanggal"></div>
+
+        <hr>
+
+        <p class="struk-note">
+            Terima kasih atas pesanan anda<br>
+            Semoga Layanan Pesan tanpa antri ini <br>
+            bisa membantu anda untuk menikmati cofeee <br>
+            Silakan scan QR di kasir untuk mengambil pesanan 
+        </p>
+
+        <hr>
+
+        <div id="strukItems"></div>
+
+        <div class="struk-total" id="strukTotal"></div>
+
+        <hr>
+
+        <div id="qrcode"></div>
+
+        <p class="struk-small">Tunjukkan struk ini ke kasir</p>
+        <div class="struk-btn">
+    <button class="struk-action" onclick="tutupStruk()">Tutup</button>
+    <button class="struk-action" onclick="simpanStruk()">Simpan</button>
+</div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<!-- PANGGIL FILE JS -->
+<script src="pesanan.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1866 @@
+
+/* HTML & Body full tinggi */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   NAVBAR INTERAKTIF (HOVER + ACTIVE)
+========================= */
+
+
+.nav a{
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 30px;
+    transition: color 0.25s ease;
+}
+
+/* GARIS BAWAH HALUS */
+.nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #d2ac8b; /* warna coffee */
+    transition: width 0.3s ease;
+}
+
+/* HOVER (cursor ke menu) */
+.nav a:hover{
+    color: #d2ac8b;
+}
+
+.nav a:hover::after{
+    width: 100%;
+}
+
+/* ACTIVE (halaman sedang dibuka) */
+.nav a.active{
+    color: #d2ac8b;
+    font-weight: 600;
+}
+
+.nav a.active::after{
+    width: 100%;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+/*=======================================
+=========== jUdul teks halaman hubungi ========*/
+.contact-title {
+    color: white;
+    margin-top: 90px; /* tinggi navbar */
+    margin-left: 50px;
+    font-size: 40px;
+}
+
+/*=======================================
+=========== jUdul teks halaman lokasi ========*/
+.lokasi-title {
+    color: white;
+    margin-top: 90px;   /* sesuaikan tinggi navbar */
+    margin-left: 50px;
+    font-size: 40px;
+}
+
+/*=======================================
+=========== jUdul teks pesanan saya ========*/
+.order-title {
+    color: white;
+    margin-top: 90px; /* sesuaikan tinggi navbar */
+    margin-left: 50px;
+    font-size: 40px;
+}
+
+
+/*=======================================
+=========== jUdul teks menu ========*/
+
+.menu-title {
+     color: white;
+    margin: 90px 0 8px;   /* atas kecil, bawah dekat menu */
+    padding-left: 50px;
+    font-size: 40px;
+}
+
+/*=======================================
+=========== jUdul teks pembayaran ========*/
+
+.page-title {
+    margin: 90px 0 -90px;   /* atas kecil, bawah dekat menu */
+    padding-left: 50px;
+}
+
+.page-title h1 {
+    font-size: 40px;
+    color: white;
+}
+
+/* Highlight teks */
+.highlight {
+    color: yellow;
+}
+
+
+/* Container utama agar menutup penuh */
+.main-container {
+    flex: 1; /* memaksa container menutupi sisa tinggi body */
+}
+
+/* =========================
+   Toolbar
+========================= */
+/* Nav tetap di atas */
+.nav {
+    z-index: 10;
+}
+
+body{
+    margin:0;
+    font-family: Arial;
+    background:#d2ac8b;
+}
+
+/* =========================
+   BACKGROUND MENU
+========================= */
+.menu-page{
+    background-image: url("dan\ lain\ lain.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.menu-header {
+    padding-top: 90px; /* ngasih jarak dari navbar */
+    padding-left: 24px;
+    padding-bottom: 20px;
+}
+
+.menu-header h1 {
+    color: white;
+    font-size: 24px;
+}
+
+/* JUDUL MENU BIAR KELIHATAN */
+.menu-page h2{
+    color: rgb(255, 255, 255);
+}
+
+/* CARD BIAR TETAP TERBACA */
+.menu-page .card{
+    background: rgba(255,255,255,0.93);
+    border-radius:12px;
+    padding:12px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+.nav{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#d2ac8b;
+    font-size:20px;
+}
+
+.nav b{
+    font-size:28px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:black;
+    margin-right:25px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+/* =========================
+   BUTTON BAYAR
+========================= */
+
+.btn {
+    width: 160px;
+    height: 44px;
+
+    background: #ccc;
+    color: #666;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: not-allowed;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+
+
+/* Hover efek */
+.btn.active:hover {
+    background-color: #5a3f3f; /* warna saat hover */
+}
+
+.btn.active{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+
+    height: 44px;              /* tinggi FIX */
+    padding: 0 32px;           /* HANYA kiri kanan */
+    
+    background: #6b3e26;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;            /* 🔥 KUNCI UTAMA */
+    
+    border: none;
+    border-radius: 8px;
+
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: none;
+    filter: none;
+}
+
+/* hover hanya kalau aktif */
+.btn.active:hover{
+    background:#4a2a18;
+    transform:scale(1.08);
+}
+
+.menu-page .total-wrapper .btn,
+.menu-page .total-wrapper .btn.active{
+    width: 170px !important;
+    height: 45px !important;
+    padding: 0 !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+/* animasi muncul */
+@keyframes pop{
+    0%{transform:scale(0.9);}
+    60%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+
+/* disabled tetap rapi (tanpa 🚫 aneh) */
+.btn:disabled{
+    opacity:0.6;
+}
+/* =========================
+   MENU
+========================= */
+
+
+.card b,
+.card .price{
+    align-self: flex-start;
+}
+
+
+.card {
+    overflow: hidden;       /* 🔥 kunci utama */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;      /* biar rapi & ga keluar */
+    border-radius: 10px;
+}
+
+
+.menu-container{
+    display:grid;
+    gap:40px;
+    padding:50px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.card{
+    width:150px;
+    font-size: 20px;     /*ukuran harga*/
+    line-height: 0.5;
+    flex-direction: column;
+    
+}
+
+.card b{
+    font-size: 23px;     /* sebelumnya kecil */
+    display: block;
+    margin-top: 6px;
+    line-height: 0.9;
+    font-weight: 600;
+    min-height: 38px;
+    display: block;
+}
+
+.counter{
+    display:flex;            /*tombol tambah menu */
+    gap:10px;
+    margin-top:5px;
+    justify-content:flex-end;
+    margin-top: auto;
+}
+
+/* =========================
+   TOMBOL TAMBAH MENU
+========================= */
+.add-btn{
+    font-size: 13px;          /* ukuran teks Tambah */
+    padding: 6px 14px;        /* ukuran tombol */
+    border-radius: 8px;
+    border: none;
+    background: #6b3e26;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    
+}
+
+.add-btn:hover{
+    background: #4a2a18;
+    transform: scale(1.05);
+}
+
+/* =========================
+   TOTAL + TOMBOL
+========================= */
+
+menu-page .total-wrapper{
+    position: sticky;
+    bottom: 30px;              /* 🔥 JARAK DARI BAWAH */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 40px 50px;         /* jarak dari konten atas */
+    padding: 16px 20px;
+}
+
+.total-wrapper .btn {
+    padding: 12px 20px;
+    border-radius: 14px;
+    background: #555;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+    margin-left: auto;
+    margin-right: 30px;
+}
+
+.total-wrapper .btn.active {
+    background: #ff9800;
+    box-shadow: 0 8px 20px rgba(255,152,0,0.4);
+    transform: translateY(-2px);
+}
+
+
+#totalDisplay {
+    margin: 0;
+    color: #333;   /* HITAM / GELAP */
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* tombol bayar agak ke kiri */
+.total-wrapper .btn{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    /* TARIK KE KIRI */
+    justify-content: flex-start;
+}
+
+
+/* =========================
+   ORDER ITEM
+========================= */
+.order-item{
+    width:100%;
+    max-width:100%;
+    box-sizing: border-box;
+    background:white;
+    padding:10px;
+    margin-bottom:20px;
+    display:flex;
+    gap:10px;
+}
+/* =========================
+   TOMBOL BAYAR FINAL (STABIL)
+========================= */
+.menu-page .total-wrapper .btn {
+    width: 260px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+
+    background: #bdbdbd;   /* abu sebelum aktif */
+    cursor: not-allowed;
+    align-self: flex-start;
+    position: relative;
+    margin-top: -40px;
+    margin-right: 60px;
+    transition: background 0.25s ease, transform 0.2s ease;
+}
+
+/* AKTIF */
+.menu-page .total-wrapper .btn.active {
+    background: #6b3e26;   /* coklat */
+    cursor: pointer;
+}
+
+/* HOVER */
+.menu-page .total-wrapper .btn.active:hover {
+    background: #4a2a18;
+    transform: scale(1.05);
+}
+
+/* DISABLED */
+.menu-page .total-wrapper .btn:disabled {
+    opacity: 1;
+}
+
+/* PAYMENT CARD */
+.payment-card{
+    background:white;
+    border-radius:12px;
+    padding:16px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.payment-card h3{
+    margin:0;
+}
+
+.payment-card p{
+    margin:4px 0 0;
+    color:gray;
+}
+
+.lihat{
+    color:#6b3e26;
+    font-weight:bold;
+}
+
+/* MODAL */
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.4);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:16px;
+}
+
+/* PAYMENT OPTION */
+.payment-option{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.payment-option:hover{
+    background:#f5f5f5;
+}
+
+.payment-option img{
+    width:32px;
+}
+
+/* RADIO BULAT */
+.radio{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:2px solid #ccc;
+    transition:0.3s;
+}
+
+/* AKTIF */
+.payment-option.active .radio{
+    background:#2ecc71;
+    border-color:#2ecc71;
+    box-shadow:0 0 8px #2ecc71;
+    transform:scale(1.2);
+}
+
+/* TOMBOL TUTUP */
+.close-btn{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#6b3e26;
+    color:white;
+    cursor:pointer;
+}
+
+
+
+/* ======================= Halaman pembayaran ======================= */
+#paymentPanel {
+    width: 430px;      /* samakan dengan kotak total harga */
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+/* Payment options */
+.payment-option img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Tombol bayar di bawah */
+button.btn {
+    width: 150px;       /* samakan dengan panel */
+    padding: 0px; /* lebih besar */
+    font-size: 18px;    /* lebih jelas */
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.total-box {                /* total di Menu */
+    width: 430px;          /* lebar kotak */
+    padding: 15px;         /* jarak dalam kotak */
+    border-radius: 10px;   /* sudut membulat */
+    background: #ffffff;      /* warna kotak */
+    margin-left: 50px;     /* posisi horizontal */
+}
+
+.payment-card {
+    width: 430px;           /* samakan lebar dengan kotak total harga */
+    padding: 15px;          /* jarak dalam kotak */
+    border-radius: 10px;    /* sudut membulat */
+    background: #fff;       /* warna kotak */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* efek bayangan */
+    cursor: pointer;        /* muncul tangan saat hover */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 50px;      /* posisi horizontal */
+}
+
+/* =========================
+   Teks Nama Menu Dihalaman Pembayaran
+========================= */
+.item-name {
+    font-size: 24px;      /* ukuran nama menu */
+    font-weight: 600;     /* tebal */
+    color: #333;          /* warna teks bisa diubah */
+}
+
+.item-price {
+    font-size: 20px;      /* ukuran harga */
+    font-weight: 500;     /* agak tebal */
+    color: #6b3e26;       /* warna cokelat supaya matching */
+
+}
+
+
+/* ==== Background Pembayaran ==== */
+body {
+    background-image: url('pesanan\ saya.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* =========================
+   COUNTER PEMBAYARAN FINAL
+========================= */
+
+.payment-counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.payment-counter button {
+    width: 50px;             /* lebih besar */
+    height: 50px;            /* lebih besar */
+    font-size: 24px;         /* angka + / - lebih besar */
+    font-weight: bold;
+    border-radius: 12px;     /* sudut membulat */
+    border: none;
+    background-color: #6b3e26; /* cokelat sesuai tombol lain */
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.payment-counter button:hover {
+    background-color: #4a2a18; /* warna hover lebih gelap */
+    transform: scale(1.05);
+}
+
+.payment-counter .counter-value {
+    min-width: 40px;         /* lebih besar agar angka mudah dibaca */
+    text-align: center;
+    font-size: 22px;         /* ukuran angka lebih jelas */
+    font-weight: 600;
+}
+
+/* ===== FIX FINAL TOMBOL BAYAR ===== */
+.menu-page .total-wrapper .btn.active{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 70px;
+    padding: 0px 100px;
+
+    line-height: 1;
+}
+
+/* =========================
+    HALAMAN PESANAN SAYA
+========================= */
+
+/* =========================
+   ORDER COVER (AMAN)
+========================= */
+.order-cover{
+    background: rgba(255,255,255,0.4); /* putih transparan */
+    max-width: 550px;                 /* cover boleh lebih lebar */
+    margin: 30px 0 40px 40px;         /* posisi kiri */
+    padding: 30px 0;                  /* ATAS BAWAH saja */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   BACKGROUND PESANAN SAYA
+========================= */
+body.order-page{
+    background-image: url("pembayaran.jpeg"); /* ganti sesuai gambar */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.order-total-box {
+    width: 460px;
+    padding: 33px;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(243, 243, 243, 0.1);
+    margin-left: 50px; /* sesuaikan posisi */
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.order-page .order-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    width: 458px;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    margin-left: 50px; /* sesuaikan posisi */
+}
+
+
+.order-page .order-img {
+    width: 90px;
+    border-radius: 10px;
+}
+
+.order-page .order-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* 🔥 INI YANG KAMU MAU BESARKAN */
+.order-page .item-name {
+    font-size: 23px;
+    font-weight: 700;
+    color: #333;
+}
+
+.order-page .item-price {
+    font-size: 18px;
+    font-weight: 550;
+    color: #6b3e26;
+    margin-top: 6px;
+}
+
+.order-date {
+    background: white;
+    padding: 26px;
+    border-radius: 12px;
+    width: 460px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    font-size: 20px;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    margin-left: 50px; /* sesuaikan posisi */
+}
+
+
+@media (max-width: 600px){
+    .order-page .order-item,
+    .order-page .order-total-box,
+    .order-page .order-date{
+        width: 90%;
+    }
+
+    .order-page .item-name{
+        font-size: 20px;
+    }
+
+    .order-page .item-price{
+        font-size: 16px;
+    }
+}
+/*=================================*/
+/* program STRUK INI PROGRAM STRUK*/
+/*=================================*/
+/* STRUK OVERLAY */
+.struk-overlay {
+    position: fixed;
+    inset: 0;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.struk-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 320px;
+    position:relative;
+    pointer-events: auto;
+    transform:scale(0.8);
+    opacity: 0;
+    transition: all 0.3s ease opacity 0.3s ease;
+}
+
+
+
+.struk-box.show {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.struk-title {
+    text-align: center;
+    transform: translateX(-34px);
+}
+
+.struk-note{
+    font-size:13px;
+}
+
+.struk-small{
+    font-size:16px;   /* sedikit lebih besar */
+    color:gray;
+    margin-top: 10px;
+    text-align: center;
+
+    width: 100%;
+    display: block;
+}
+
+#strukItems{
+    text-align:left;
+    font-size:13px;
+}
+
+.struk-item{
+    display:flex;
+    justify-content:space-between;
+}
+
+.struk-total{
+    font-weight:bold;
+    font-size:16px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.struk-btn{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.struk-btn button{
+    flex:1;
+    padding:8px;
+    border:none;
+    background:#6b3e26;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.struk-action {
+    transition: transform 0.15s ease, background-color 0.2s !important;
+}
+
+.struk-action:active {
+    transform: scale(0.92) !important;
+}
+
+/* =========================
+   HALAMAN HUBUNGI KAMI
+========================= */
+
+/* =========================
+   BACKGROUND HALAMAN HUBUNGI KAMI
+========================= */
+body.contact-page-body{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)
+        ),
+        url("pesanan\ saya.jpeg"); /* ganti sesuai gambar kamu */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.contact-card {
+    position: relative;
+    width: 480px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    z-index: 1;
+    min-height: 480px;
+    box-sizing: border-box;
+}
+
+
+/* CARD FORM */
+.contact-card {
+    position: relative;
+    width: 480px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    z-index: 1;
+    min-height: 480px;
+    overflow: hidden;
+}
+
+.contact-page {
+    min-height: calc(100vh - 100px);
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 40px;
+    align-items: center;
+    position: relative;
+}
+
+.contact-card h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.contact-desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #6b3e26;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px 12px 12px 42px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #6b3e26;
+}
+
+.input-group.textarea i {
+    top: 18px;
+    transform: none;
+}
+
+.input-group textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* =========================
+   FLOATING WHATSAPP
+========================= */
+
+.wa-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 72px;
+    height: 72px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    z-index: 9999;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.wa-float:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+@media (max-width:600px){
+    .contact-page {
+        padding: 20px;
+        justify-content: center;
+    }
+
+    .contact-card {
+        width: 100%;
+    }
+}
+
+/* =========================
+   HALAMAN LOKASI COFFEE
+========================= */
+
+.lokasi-page {
+    padding-top: 50px; /* SESUAI tinggi navbar */
+}
+
+.lokasi-title {
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+.lokasi-section {
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.lokasi-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: flex;
+    gap: 30px;
+    max-width: 950px;
+    align-items: stretch;
+}
+
+/* MAP */
+.lokasi-map iframe {
+    width: 480px;        /* lebih besar sedikit */
+    height: 320px;
+    border-radius: 14px;
+    border: none;
+}
+
+/* INFO KANAN */
+.lokasi-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* FOTO COFFEE */
+.lokasi-img {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+/* TEKS */
+.lokasi-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* TOMBOL MAP */
+.btn-map {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    background: #6b3e26;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    width: fit-content;
+    transition: 0.2s;
+}
+
+.btn-map:hover {
+    background: #4a2a18;
+    transform: scale(1.05);
+}
+
+/* MAP WRAPPER */
+.lokasi-map {
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    flex: 1;
+    display: flex;
+}
+
+/* EFEK TIMBUL SAAT HOVER */
+.lokasi-map:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* IFRAME */
+.lokasi-map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .lokasi-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lokasi-map iframe {
+        width: 100%;
+        height: 260px;
+    }
+
+    .lokasi-img {
+        max-width: 100%;
+    }
+
+    .lokasi-section,
+    .lokasi-title {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+/* ================= REGISTER SECTION ================= */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.6);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+.nav b {
+    color: #fff;
+    font-size: 25px;
+}
+
+.nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+/* REGISTER SECTION */
+.register-section {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("img/bg-coffee.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+
+/* BOX */
+.register-box {
+    background: #fff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.register-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* INPUT */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.input-group .icon {
+    color: #6F4E37;
+    font-size: 15px;
+    margin-right: 8px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* EYE ICON */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    color: #6F4E37;
+}
+
+/* BUTTON TIMBUL */
+.btn-register {
+    width: 100%;
+    padding: 12px;
+    background: #6F4E37;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #5a3f2c;
+    transition: all 0.2s ease;
+}
+
+.btn-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #5a3f2c;
+}
+
+.btn-register:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 #5a3f2c;
+}
+
+/* =========================
+   RESPONSIVE REGISTER PAGE ONLY
+   ========================= */
+@media (max-width: 768px) {
+
+    .register-section {
+        padding: 100px 15px 30px;
+    }
+
+    .register-section .register-box {
+        width: 100%;
+        max-width: 360px;
+        padding: 25px 20px;
+        border-radius: 10px;
+    }
+
+    .register-section .register-box h2 {
+        font-size: 18px;
+    }
+
+    .register-section .input-group {
+        padding: 10px;
+    }
+
+    .register-section .input-group .icon {
+        font-size: 14px;
+        margin-right: 6px;
+    }
+
+    .register-section .toggle-password {
+        right: 10px;
+        font-size: 14px;
+    }
+
+    .register-section .btn-register {
+        font-size: 14px;
+        padding: 11px;
+    }
+}
+
+/* =========================
+   RESPONSIVE REGISTER PAGE ONLY
+   ========================= */
+@media (max-width: 768px) {
+
+    .register-section {
+        padding: 100px 15px 30px;
+    }
+
+    .register-section .register-box {
+        width: 100%;
+        max-width: 360px;
+        padding: 25px 20px;
+        border-radius: 10px;
+    }
+
+    .register-section .register-box h2 {
+        font-size: 18px;
+    }
+
+    .register-section .input-group {
+        padding: 10px;
+    }
+
+    .register-section .input-group .icon {
+        font-size: 14px;
+        margin-right: 6px;
+    }
+
+    .register-section .toggle-password {
+        right: 10px;
+        font-size: 14px;
+    }
+
+    .register-section .btn-register {
+        font-size: 14px;
+        padding: 11px;
+    }
+}
+
+/* EXTRA SMALL HP */
+@media (max-width: 480px) {
+
+    .register-section .register-box {
+        max-width: 100%;
+    }
+
+    .register-section .register-box h2 {
+        font-size: 16px;
+    }
+}
+
+
+.hero-top {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+    color: white;
+}
+
+
+/* ================= HOME HALAMAN BARU ================= */
+/* ================= HOME HALAMAN BARU ================= */
+
+/* ================= HOME HALAMAN ATAS ================= */
+.home-top{
+    min-height:100vh;
+    background:linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+    url("atas.jpeg"); /* ganti sesuai gambar kamu */
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    flex-direction:column;
+}
+
+/* agar konten di tengah */
+.hero-top{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+    text-align:left;
+    color:white;
+    padding:80px 50px;
+}
+
+/* teks */
+.hero-top h1{
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+/* tombol */
+.hero-top .btn{
+    padding:14px 30px;
+    border-radius:30px;
+    background:#6f4e37;
+    color:white;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.hero-top .btn:hover{
+    background:#5a3d2b;
+}
+
+/* =========================
+   BACKGROUND HALAMAN REGISTRASI
+========================= */
+body.register-page {
+    background:
+        url("dan\ lain\ lain.jpeg");   /* ganti dengan gambar kamu */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ================= HOME BAWAH ================= */
+.home-bottom{
+    min-height:auto;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("bawah.jpeg") center/cover no-repeat;
+    display:flex;
+    align-items:flex-start;
+    justify-content: flex-start;
+    padding: 120px 50px 300px;
+}
+
+/* teks */
+.home-bottom .hero h1{
+    font-size:2rem;
+    margin-bottom:40px;
+    max-width: 500px;
+
+}
+
+.home-bottom .hero {
+    max-width: 600px;
+    color:white
+}
+
+/* tombol */
+.home-bottom .hero .btn{
+    padding:14px 36px;
+    border-radius:30px;
+    font-size:16px;
+}
+
+@media(max-width:768px){
+    .home-bottom .hero{
+        padding:25px;
+    }
+
+    .home-bottom .hero h1{
+        font-size:1.4rem;
+    }
+}
+
+:root{
+    --theme-color:#6b3e26;
+}
+
+.facility-section{
+    background:#fff;
+    padding:30px 30px;
+    text-align:center;
+}
+
+.facility-list{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:nowrap;
+    max-width:1000px;
+    margin:30px auto 0;
+}
+
+.facility-card{
+    background:#fff;
+    border-radius:14px;
+    padding:18px 16px;
+    width:150px;
+    text-align:left;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.facility-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 28px rgba(0,0,0,0.15);
+}
+
+.facility-card .icon i{
+    font-size:26px;
+    color:var(--theme-color) !important;
+    margin-bottom:10px;
+}
+
+.facility-card h3{
+    font-size:14px;
+    margin-bottom:6px;
+}
+
+.facility-card p{
+    font-size:12px;
+    color:#666;
+    line-height:1.4;
+}
+
+@media (max-width:900px){
+    .facility-list{
+        flex-wrap:wrap;
+    }
+    .facility-card{
+        width:45%;
+    }
+}
+
+@media (max-width:500px){
+    .facility-card{
+        width:100%;
+    }
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .hero-top h1{
+        font-size:1.6rem;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .hero-top {
+        padding: 0 20px;
+        text-align: center;
+    }
+}
+
+/* =========================
+   COVER PUTIH TRANSPARAN
+========================= */
+/* COVER PUTIH PANJANG */
+.total-cover {
+    bottom: 20px;
+    width: 100%;
+    margin: 30px auto;
+
+    background: rgba(255,255,255,0.0);
+    border-radius: 16px;
+    padding: 30px 16px;
+}
+
+
+@media (max-width: 480px) {
+    .total-wrapper {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* BOX TOTAL HARGA (TETAP ADA) */
+.total-box h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* BUTTON */
+.btn {
+    background: #5a3b2e;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/*======================= */
+/*======= cover btn bayar pembayaran=======*/
+/* =========================
+   PAYMENT COVER (AMAN)
+========================= */
+.payment-cover{
+    background: rgba(255,255,255,0.40);
+    max-width: 550px;
+    margin: 140px auto 40px;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin: 120px 0 40px 40px;
+    padding: 30px 0;
+    overflow: hidden;
+}
+
+#daftarPesanan{
+    width: 100%;
+    padding: 0 5px;
+    box-sizing: border-box;
+}
+
+#paymentPanel,
+.bayar-btn{
+    width: 430px;
+    margin-left: 50px;
+}
+
+.bayar-btn{
+    height: 60px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+@media (max-width:600px){
+    .payment-cover{
+        margin: 20px 15px;
+        padding: 22px 18px;
+    }
+}
+
+/* OVERLAY */
+.notif-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+/* BOX */
+.notif-box{
+    background: rgba(255,255,255,0.95);
+    width: 320px;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    transform: scale(0.8);
+    opacity: 0;
+    animation: fadeScale 0.35s forwards;
+}
+
+/* ICON */
+.notif-icon{
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.notif-box button{
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #6b3e26;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ANIMASI */
+@keyframes fadeScale{
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* SHAKE (GAGAL) */
+.shake{
+    animation: shake 0.35s;
+}
+@keyframes shake{
+    0%{transform:translateX(0)}
+    25%{transform:translateX(-6px)}
+    50%{transform:translateX(6px)}
+    75%{transform:translateX(-6px)}
+    100%{transform:translateX(0)}
+}
+
+.notif-overlay[style*="display: flex"] .notif-box{
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ===== FIX POSISI TOMBOL BAYAR PEMBAYARAN ===== */
+.bayar-wrapper {
+    width: 430px;
+    margin-left: -190px;
+    display: flex;
+}
+
+.bayar-wrapper > button {
+    margin-left: auto;      /* kunci ke kanan */
+    margin-right: 30px;     /* 🔥 ubah angka ini */
+}
+
+/* ===== NOTIF TEXT CUSTOM ===== */
+
+.notif-text-top {
+    font-size: 18px;      /* teks atas lebih besar */
+    font-weight: 500;     /* tebal */
+     color: #6F4E37;     /* coklat
+    margin-bottom: 12px;  /* jarak ke teks bawah */
+}
+
+.notif-text-bottom {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+@media (max-width:900px){
+    .menu-container{
+        justify-content:center;
+    }
+
+    .order-item{
+        width:90%;
+    }
+
+    .hero{
+        padding:80px 30px;
+    }
+
+    /* FIX TOMBOL STRUK TIDAK BISA DIKLIK */
+
+/* ===== FIX TOTAL TOMBOL STRUK ===== */
+.struk-overlay {
+    z-index: 99999;
+}
+
+.struk-box {
+    position: relative;
+    z-index: 100000;
+}
+
+.struk-btn {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.struk-action {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #6b3e26;
+    color: white;
+    font-size: 14px;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    transition: transform 0.15 ease, background 0.2s;
+}
+
+.struk-action:hover {
+    background: #4a2a18;
+}
+
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+@media (max-width:600px){
+
+    .nav{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+
+    .nav a{
+        margin-right:10px;
+        font-size:16px;
+    }
+
+    .hero{
+        height:350px;
+        padding:50px 20px;
+        font-size:14px;
+    }
+
+    .menu-container{
+        padding:20px;
+        gap:20px;
+        justify-content:center;
+    }
+
+   @media (max-width:600px){
+    .menu-page .total-wrapper{
+        flex-direction: column;
+        gap: 14px;
+        margin: 20px;
+        bottom: 20px;   /* jarak bawah HP */
+    }
+
+    .total-box,
+    .menu-page .total-wrapper .btn{
+        width: 100%;
+    }
+}
+
+    .total-wrapper{
+        flex-direction:column;
+        gap:15px;
+        margin:20px;
+    }
+
+    .total-box,
+    .btn{
+        width:80%;
+    }
+
+    .total-wrapper .btn{
+        margin-right:0;
+    }
+}
+

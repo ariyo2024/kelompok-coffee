@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pembayaran</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="nav">
+<b>coffee</b>
+<div>
+<a href="index.html">home</a>
+<a href="hubungi.html">Hubungi kami</a>
+<a href="lokasi.html">Lokasi coffee</a>
+<a href="pesanan.html">pesanan saya</a>
+</div>
+</div>
+
+<div class="page-title">
+    <h1>Jumlah Pesanan</h1>
+</div>
+
+<div class="payment-cover">
+
+<div id="daftarPesanan" style="margin-left:50px"></div>
+
+<div class="total-box" style="margin-left:50px">
+<h3>Total Harga : <span id="totalHarga"></span></h3>
+</div>
+
+<!-- PAYMENT CARD -->
+<div class="payment-card" style="margin-left:50px" onclick="togglePayment()">
+    <div>
+        <h2>Metode Pembayaran</h2>
+        <p id="paymentText">Pilih metode pembayaran</p>
+    </div>
+    <span class="lihat">Lihat &gt;</span>
+</div>
+
+<!-- PANEL PUTIH (AWALNYA TERTUTUP) -->
+<div id="paymentPanel" class="modal-content" style="margin-left:50px; display:none; margin-top:10px">
+
+    <div class="payment-option" onclick="selectPayment('Dana', event)">
+        <img src="dana.jpeg">
+        <span>Dana</span>
+        <div class="radio"></div>
+    </div>
+
+    <div class="payment-option" onclick="selectPayment('ShopeePay', event)">
+        <img src="shopepay.jpeg">
+        <span>ShopeePay</span>
+        <div class="radio"></div>
+    </div>
+
+    <div class="payment-option" onclick="selectPayment('OVO', event)">
+        <img src="ovoo.jpeg">
+        <span>OVO</span>
+        <div class="radio"></div>
+    </div>
+
+    <div class="payment-option" onclick="selectPayment('Gopay', event)">
+        <img src="gopay.jpeg">
+        <span>Gopay</span>
+        <div class="radio"></div>
+    </div>
+
+    <button class="close-btn" onclick="togglePayment()">Tutup</button>
+</div>
+
+<!-- TOMBOL BAYAR (DI BAWAH SEMUA) -->
+<br>
+<div class="bayar-wrapper">
+<button class="btn active" onclick="bayarSekarang()">
+    Bayar
+</button>
+
+<!-- NOTIFIKASI -->
+<div id="notifOverlay" class="notif-overlay">
+    <div id="notifBox" class="notif-box">
+        <div id="notifIcon" class="notif-icon">✔</div>
+        <h2 id="notifTitle"></h2>
+        <p id="notifText"></p>
+        <button id="notifBtn" onclick="closeNotif()">Continue</button>
+    </div>
+</div>
+
+<script src="pembayaran.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
